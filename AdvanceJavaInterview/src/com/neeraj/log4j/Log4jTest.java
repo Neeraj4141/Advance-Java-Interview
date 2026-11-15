@@ -26,7 +26,7 @@ public class Log4jTest {
 	}
 	
 	/*
-	 * log4j.rootLogger=info, file, stdout
+	 * log4j.rootLogger=Debug, file, stout
 	 * 
 	 * # Direct log messages to a log file
 	 * log4j.appender.file=org.apache.log4j.RollingFileAppender

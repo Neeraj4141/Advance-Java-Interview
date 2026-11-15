@@ -2,7 +2,7 @@
 
 1) Explain what is Log4j?
   log4j stands for logging message for java . it is open source framework for log messages of your
- programe to set there final destinations like databas,file,network,console.
+ program to set there final destinations like databas,file,network,console.
 
 2.Lavel
 debug-info-warn-error-fatal
