@@ -64,7 +64,8 @@ Q. Where do you find concrete classes of Statement and Prepared Statement?
 A. Java.SQL Package.
 
 Q. What is a Data connection pool?
-A.  Data Connection Pool is a pool of connections. It is created at the application startup. Ideally, one DCP is created for one Database. If your application has multiple Databases then multiple DCP will be created, one for each Database.
+A.  Data Connection Pool is a pool of connections. It is created at the application startup. 
+Ideally, one DCP is created for one Database. If your application has multiple Databases then multiple DCP will be created, one for each Database.
 
 The advantages of DCP are: 
 
