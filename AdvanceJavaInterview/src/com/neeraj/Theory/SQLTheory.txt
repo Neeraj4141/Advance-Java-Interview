@@ -15,7 +15,8 @@ A. An outer join is a type of join that returns all rows from one table and matc
 If there is no match, the results is NULL on the side of the table that doesn't have a match.
 
 Q. What is inner join?
-A. An inner join returns rows when there is a match in both tables being joined. It is the most common type of join.
+A. An inner join returns rows when there is a match in both tables being joined.
+It is the most common type of join.
 
 Q. What are left-join and right-join?
 A. Left-join - A left-join returns all rows from left table, and matched rows from the right table.
