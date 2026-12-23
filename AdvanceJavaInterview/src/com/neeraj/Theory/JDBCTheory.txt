@@ -102,7 +102,8 @@ A. 1. It can offer better performance.
    4. It can simplify structure of database.
 
 Q. What is the disadvantage of Business Primary Key?
-A. Business Primary key can be changed in the future. If you change primary key and foreign key will become invalid, and produce disintegrated data.
+A. Business Primary key can be changed in the future. If you change primary key 
+then foreign key will become invalid, and produce disintegrated data.
 
 Q. What is normalization?
 A. Achieve atomic column, primary key, and removing data redundancy is called normalization.
