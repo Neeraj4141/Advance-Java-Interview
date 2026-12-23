@@ -120,7 +120,7 @@ A. A value like an atom that can not be further divided. like "name" can be divi
   "first name" and "last name" but "first name" can not be divided further. 
    Or address can be divided into address, city, state, country.
 
-Q. What is De-normalization?When do you use de-normalization?
+Q. What is De-normalization?
 A. When we deviate from normalization and duplicate the data in multiple table then it is de-normalization.
 
 Q. When do you use de-normalization?
