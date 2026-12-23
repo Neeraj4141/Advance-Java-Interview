@@ -83,7 +83,7 @@ A. Configure DCP "datasource" tag in web.xml.
 Q. If an application is connected with 4 databases then how many database connection pools are expected?
 A. 4
 
-Q. How JDBC is following Bridge Design Pattern? How did you create NBPK in your application?
+Q. How JDBC is following Bridge Design Pattern?
 A. Because JDBC is a set of interface like Connection, ResultSet, Statement etc.
    and we will find their implementation classes in a driver jar file(mySQLConnector.jar).
    1. DriverManager.getConnection() follows factory design patterns 
