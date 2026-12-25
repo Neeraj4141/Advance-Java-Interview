@@ -109,11 +109,10 @@ Q. What is normalization?
 A. Achieve atomic column, primary key, and removing data redundancy is called normalization.
 
 Q. How many types of normalization forms are available?
-A. There are  3 Normalization Forms and the rest are Boyce and Codd Normalization rules.
+A. There are  3 Normalization Forms rules.
    a. 1NF - Each column in a table must have atomic values.  Atomic value can not be divided.
    b. 2NF - Each Table should have Primary Key
    c. 3NF- Data redundancy should be removed with help of Primary Key and Foreign Key
-   d. Boyce and Codd Normal Form (BCNF)
 
 Q. What is the atomic value?
 A. A value like an atom that can not be further divided. like "name" can be divided into
