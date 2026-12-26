@@ -21,8 +21,9 @@ It is the most common type of join.
 Q. What are left-join and right-join?
 A. Left-join - A left-join returns all rows from left table, and matched rows from the right table.
 If no match is found, NULL values are returns for columns from right table.
-   Right-join - A right-join returns all rows from right table, and matched rows from the left table.
-   If no match is found, NULL values are returns for columns from left table.
+
+Right-join - A right-join returns all rows from right table, and matched rows from the left table.
+If no match is found, NULL values are returns for columns from left table.
 
 Q. What is an index?
 A. Index is a pointer to table row in ascending and descending orders. 
